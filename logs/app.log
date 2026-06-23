@@ -142,3 +142,23 @@
 2026-06-23 16:44:33,528 - 127.0.0.1 - - [23/Jun/2026 16:44:33] "[35m[1mPOST /api/students HTTP/1.1[0m" 201 -
 2026-06-23 16:44:42,970 - 127.0.0.1 - - [23/Jun/2026 16:44:42] "GET /api/analytics HTTP/1.1" 200 -
 2026-06-23 16:45:05,814 - 127.0.0.1 - - [23/Jun/2026 16:45:05] "GET /api/students HTTP/1.1" 200 -
+2026-06-23 17:15:51,945 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:5012
+2026-06-23 17:15:51,946 - [33mPress CTRL+C to quit[0m
+2026-06-23 17:15:51,952 -  * Restarting with stat
+2026-06-23 17:15:52,719 -  * Debugger is active!
+2026-06-23 17:15:52,728 -  * Debugger PIN: 401-803-026
+2026-06-23 17:15:56,944 - 127.0.0.1 - - [23/Jun/2026 17:15:56] "GET / HTTP/1.1" 200 -
+2026-06-23 17:16:04,601 - 127.0.0.1 - - [23/Jun/2026 17:16:04] "GET /api/students HTTP/1.1" 200 -
+2026-06-23 17:16:10,854 - 127.0.0.1 - - [23/Jun/2026 17:16:10] "DELETE /api/students/1 HTTP/1.1" 200 -
+2026-06-23 17:16:11,176 - 127.0.0.1 - - [23/Jun/2026 17:16:11] "GET /api/students HTTP/1.1" 200 -
+2026-06-23 17:16:13,098 - 127.0.0.1 - - [23/Jun/2026 17:16:13] "GET / HTTP/1.1" 200 -
+2026-06-23 17:16:28,025 - 127.0.0.1 - - [23/Jun/2026 17:16:28] "GET / HTTP/1.1" 200 -
+2026-06-23 17:16:45,684 -  * Detected change in 'C:\\Users\\User\\OneDrive\\Desktop\\student_management\\calculations.py', reloading
+2026-06-23 17:16:45,758 -  * Restarting with stat
+2026-06-23 17:16:46,408 -  * Debugger is active!
+2026-06-23 17:16:46,414 -  * Debugger PIN: 401-803-026
+2026-06-23 17:17:03,740 -  * Detected change in 'C:\\Users\\User\\OneDrive\\Desktop\\student_management\\calculations.py', reloading
+2026-06-23 17:17:03,884 -  * Restarting with stat
+2026-06-23 17:17:04,804 -  * Debugger is active!
+2026-06-23 17:17:04,811 -  * Debugger PIN: 401-803-026

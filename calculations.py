@@ -34,7 +34,7 @@ def process_analytics(students):
         "CS": sum(s['cs'] for s in students) / total_students if total_students > 0 else 0
     }
 
-    # 5. Top 10 Performers
+    # 5. Top 10 Performers student list 
     sorted_students = sorted(students, key=lambda x: x['total'], reverse=True)[:10]
     top_names = [s['name'] for s in sorted_students]
     top_marks = [s['total'] for s in sorted_students]
